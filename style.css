@@ -1,0 +1,34 @@
+/* Ranglar shu yerda: dizaynni o'zgartirish uchun avval shularni almashtiring */
+:root {
+  color-scheme: light dark;
+  --bg: #ffffff;
+  --text: #1f2328;
+  --link: #0969da;
+}
+
+/* Tizimda dark mode yoqilgan bo'lsa ishlaydi */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0d1117;
+    --text: #e6edf3;
+    --link: #58a6ff;
+  }
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 1rem/1.6 system-ui, sans-serif;
+}
+
+/* Kontent kengligi; mobil ekranda o'zi torayadi */
+main {
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 3rem 1.25rem;
+}
+
+a {
+  color: var(--link);
+}
